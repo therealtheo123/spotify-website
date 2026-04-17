@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiple Spotify Playlists</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        iframe {
+            border-radius: 12px;
+            width: 320px;
+            height: 600px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Spotify Playlists</h1>
+
+        <div class="grid">
+
+            <!-- Playlist 1 -->
+            <iframe
+                src="https://open.spotify.com/embed/playlist/1ckscbp7NmS2g0FO2tMwQ6"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+
+            <!-- Playlist 2 (replace with your playlist link) -->
+            <iframe
+                src="https://open.spotify.com/embed/playlist/1bHfIfpyaQEUBYdwLlWJ4y?utm_source=generator"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+
+            <!-- Playlist 3 (replace with your playlist link) -->
+            <iframe
+                src="https://open.spotify.com/embed/playlist/4CDoYROZdlXrWtM9TPcfxQ?utm_source=generator"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>
+
+          <!-- Playlist 4 (replace with your playlist link) -->
+            <iframe
+                src="https://open.spotify.com/embed/playlist/2wwmMiEOSvEhht8UiUsL0e?utm_source=generator"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+            </iframe>   
+        </div>
+    </div>
+
+</body>
+</html>
